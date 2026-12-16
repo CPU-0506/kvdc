@@ -1,3 +1,3 @@
-a=input("first: ")
-b=input("second: ")
+a=int(input("first: "))
+b=int(input("second: "))
 print(a+b)
